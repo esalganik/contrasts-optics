@@ -83,14 +83,14 @@ for i = 1:4
     set(p,'HorizontalAlignment','center','FontSize',fs)
 end
 
-p = m_text(-19.5,80.75,'Greenland');
+p = m_text(-19.7,80.75,'Greenland');
 set(p,'Rotation',18,'Color',[0.2 0.2 0.2], ...
     'HorizontalAlignment','left','FontSize',fs-1)
 p = m_text(25,80.4,'Svalbard');
 set(p,'Rotation',20,'Color',[0.2 0.2 0.2], ...
     'HorizontalAlignment','left','FontSize',fs-1)
 p = m_text(2,80.4,'Fram Strait');
-set(p,'Color',[.2 .2 .2], ...
+set(p,'Rotation',-5,'Color',[.2 .2 .2], ...
     'HorizontalAlignment','center','FontSize',fs-1)
 
 % title('Study area and sea-ice concentration', 'FontSize',fs-1,'FontWeight','normal')
@@ -100,7 +100,7 @@ cb.Label.String = 'Sea ice concentration (%)';
 cb.FontSize = fs;
 pos = cb.Position;
 pos(1) = pos(1)-0.03;   % move the colorbar left
-pos(2) = pos(2)+0.145;   % move the colorbar upward
+pos(2) = pos(2)+0.135;  % move the colorbar upward
 pos(3) = pos(3)*0.65;   % reduce the colorbar width
 pos(4) = pos(4)*0.45;   % reduce the colorbar height
 cb.Position = pos;
